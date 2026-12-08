@@ -14,7 +14,7 @@ SQL. In questa esercitazione scriverai le prime query, controllerai la finestra 
 ### Prima di iniziare
 
 - Devi accedere a Observability Insights e ad almeno un tenant cliente che invia tracce o metriche.
-- Seleziona **cliente** nel commutatore tenant. SQL non viene eseguito mentre è selezionato **Tutti gli account**.
+- Select che **cliente** nel commutatore tenant. SQL non viene eseguito mentre è selezionato **Tutti gli account**.
 - Apri **Esplora** e passa alla scheda **SQL**. Utilizza **Esegui** (⌘/Ctrl + Invio) dopo ogni query.
 
 ### Eseguire query sugli eventi con `SELECT`, `FROM` e `LIMIT`

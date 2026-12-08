@@ -40,7 +40,7 @@ ht-degree: 4%
 |                 | [13. Risoluzione dei problemi](#13-troubleshooting) | Ogni messaggio di errore, cosa significa e come correggerlo |
 |                 | [14. Appendice](#14-appendix) | Limiti, formato del file di esportazione, foglio di riferimento di una pagina |
 
-&#x200B;# Introduzione
+# Introduzione
 
 ## &#x200B;1. Introduzione a SQL: lingua della telemetria
 
@@ -371,7 +371,7 @@ I grafici funzionano bene da soli, ma i dashboard li uniscono. Un dashboard è u
 
 #### Passaggio 1: prima di iniziare
 
-- **Selezionare un singolo cliente** nel commutatore tenant. **Crea dashboard** è disabilitato mentre **Sono selezionati tutti gli account**. Impossibile eseguire SQL con il tenant demo.
+- **Select un singolo cliente** nel commutatore tenant. **Crea dashboard** è disabilitato mentre **Sono selezionati tutti gli account**. Impossibile eseguire SQL con il tenant demo.
 - **Ruoli.** Chiunque abbia accesso al dashboard può aggiungere, modificare e salvare widget. La creazione o la modifica di **variabili** e l&#39;analisi della query di un widget sono limitate a **amministratori organizzazione** e **amministratori privilegiati**.
 
 #### Passaggio 2: creare il dashboard
@@ -505,7 +505,7 @@ Una formula combina aritmeticamente 2-6 query SQL denominate, ad esempio `(error
 
 [↑ Torna all&#39;inizio](#top)
 
-&#x200B;# Riferimento
+# Riferimento
 
 ## &#x200B;4. Riferimento SQL
 
@@ -1194,7 +1194,7 @@ Ogni entità curata esegue il wrapping di una metrica OpenTelemetry con il filtr
 
 [↑ Torna all&#39;inizio](#top)
 
-&#x200B;# Tutorial
+# Tutorial
 
 ## &#x200B;6. Esercitazione 1: Le prime query
 
@@ -1205,7 +1205,7 @@ SQL. In questa esercitazione scriverai le prime query, controllerai la finestra 
 ### Prima di iniziare
 
 - Devi accedere a Observability Insights e ad almeno un tenant cliente che invia tracce o metriche.
-- Seleziona **cliente** nel commutatore tenant. SQL non viene eseguito mentre è selezionato **Tutti gli account**.
+- Select che **cliente** nel commutatore tenant. SQL non viene eseguito mentre è selezionato **Tutti gli account**.
 - Apri **Esplora** e passa alla scheda **SQL**. Utilizza **Esegui** (⌘/Ctrl + Invio) dopo ogni query.
 
 ### 6.1 Eventi di query con `SELECT`, `FROM` e `LIMIT`
@@ -1660,7 +1660,7 @@ Le variabili consentono a un singolo dashboard di fornire molti servizi, livelli
 | Più valori `checkout`, `cart` | `'checkout', 'cart'` |
 | Numero `500` | `500` |
 | Valore contenente `'` | Escape come `''` |
-| Nessuna selezione | Il widget attende e mostra _Seleziona un valore per{{svc}}_ |
+| Nessuna selezione | Il widget attende e mostra a _Select un valore per{{svc}}_ |
 
 ```text
 WHERE service = {{svc}}            single select
@@ -1828,7 +1828,7 @@ SELECT percentile(duration, 95) AS p95 FROM Transaction FACET host ORDER BY p95 
 
 [↑ Torna all&#39;inizio](#top)
 
-&#x200B;# Esempi
+# Esempi
 
 ## &#x200B;10. Query manuale
 
@@ -3385,7 +3385,7 @@ SELECT count(*) AS calls, percentile(duration, 95) AS p95, count(*) FILTER (WHER
 
 [↑ Torna all&#39;inizio](#top)
 
-&#x200B;# Operare
+# Operare
 
 ## &#x200B;12. Prestazioni
 
@@ -3422,7 +3422,7 @@ Ogni query viene eseguita con un timeout di 15 secondi e un budget di lettura de
 
 I messaggi di errore vengono visualizzati nell&#39;editor quando **Convalida** o **Esegui** una query e nel widget stesso in un dashboard. Trova il messaggio nella prima colonna.
 
-| Messaggio/sintomo | Causa | Correzione |
+| Messaggio/sintomo | Causa | Correggi |
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
 | `Unknown entity 'X'` | Digita o non inserisci il nome nel catalogo | Selezionare [Dizionario dati](#5-data-dictionary) / pannello Guida query. |
 | `Attribute 'x' is not available on Entity` | Attributo non presente nell&#39;entità (ad esempio `duration` in `CpuUtilization`) | Attributi di traccia e attributi di metrica. Vedere [Dizionario dati](#5-data-dictionary). |
@@ -3446,7 +3446,7 @@ I messaggi di errore vengono visualizzati nell&#39;editor quando **Convalida** o
 | `Query 'x' must select exactly one metric…` | La sottoquery ha due aggregati | Un aggregato per sottoquery. |
 | `Unknown query name 'x' - must be one of: …` | La formula fa riferimento a un nome mancante | Fai corrispondere esattamente i nomi (distinzione maiuscole/minuscole). |
 | **Salvataggio non riuscito** | Query widget non valida sul lato server (spesso `{{var}}`) | Aprire ogni widget modificato di recente e **Eseguirlo**; correggere o rimuovere quello non valido. |
-| _Selezionare un valore per{{x}}_ | Nessuna selezione per la variabile | Scegliete un valore nella barra della variabile. |
+| _Select un valore per{{x}}_ | Nessuna selezione per la variabile | Scegliete un valore nella barra della variabile. |
 | _Nessuna attività nell&#39;ultimo ..._ | Nessuna riga nella finestra | Ampliare la finestra; verificare i filtri con una query di individuazione ([Individuazione dati](#101-data-discovery)). |
 | Linee divise in punti | Bucket più piccolo della cadenza dati | Utilizzare `TIMESERIES AUTO` (≥ 2 min) o un grafico a barre. |
 | Facet mostra un gruppo di stringhe vuoto | Attributo mancante in alcune righe | Aggiungi `WHERE attr != ''`. |
